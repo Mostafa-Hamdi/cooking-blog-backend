@@ -1,0 +1,14 @@
+{
+  "collectionName": "components_components_bullets",
+  "info": {
+    "displayName": "bullet"
+  },
+  "options": {},
+  "attributes": {
+    "bullet": {
+      "type": "string",
+      "required": true
+    }
+  },
+  "config": {}
+}

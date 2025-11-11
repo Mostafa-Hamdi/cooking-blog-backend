@@ -1,0 +1,20 @@
+{
+  "kind": "collectionType",
+  "collectionName": "subscripers",
+  "info": {
+    "singularName": "subscriper",
+    "pluralName": "subscripers",
+    "displayName": "subscriper"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "email": {
+      "type": "email",
+      "required": true,
+      "unique": true
+    }
+  }
+}

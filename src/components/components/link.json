@@ -1,0 +1,42 @@
+{
+  "collectionName": "components_components_links",
+  "info": {
+    "displayName": "link"
+  },
+  "options": {},
+  "attributes": {
+    "label": {
+      "type": "string",
+      "required": true
+    },
+    "url": {
+      "type": "string",
+      "required": true
+    },
+    "isBtn": {
+      "type": "boolean",
+      "required": true,
+      "default": false
+    },
+    "btnType": {
+      "type": "enumeration",
+      "conditions": {
+        "visible": {
+          "==": [
+            {
+              "var": "isBtn"
+            },
+            true
+          ]
+        }
+      },
+      "enum": [
+        "primary",
+        "secondary",
+        "accent",
+        "transparent"
+      ]
+    }
+  },
+  "config": {}
+}

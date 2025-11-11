@@ -1,0 +1,36 @@
+{
+  "collectionName": "components_layout_footers",
+  "info": {
+    "displayName": "footer"
+  },
+  "options": {},
+  "attributes": {
+    "logo": {
+      "type": "media",
+      "multiple": false,
+      "required": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "menuItems": {
+      "type": "component",
+      "component": "components.link",
+      "repeatable": true
+    },
+    "socialLinks": {
+      "type": "component",
+      "component": "components.social-links",
+      "repeatable": false,
+      "required": true
+    },
+    "copyRight": {
+      "type": "string",
+      "required": true
+    }
+  },
+  "config": {}
+}

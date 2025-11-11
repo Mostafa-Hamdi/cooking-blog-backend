@@ -1,0 +1,35 @@
+{
+  "collectionName": "components_layout_explore_sections",
+  "info": {
+    "displayName": "exploreSection"
+  },
+  "options": {},
+  "attributes": {
+    "badge": {
+      "type": "component",
+      "component": "components.badge",
+      "repeatable": false
+    },
+    "heading": {
+      "type": "string",
+      "required": true
+    },
+    "paragraph": {
+      "type": "text",
+      "required": true
+    },
+    "link": {
+      "type": "component",
+      "component": "components.link",
+      "repeatable": false,
+      "required": true
+    },
+    "palettes": {
+      "type": "component",
+      "component": "components.palette",
+      "repeatable": true,
+      "required": true
+    }
+  },
+  "config": {}
+}

@@ -1,0 +1,28 @@
+{
+  "collectionName": "components_components_author_infos",
+  "info": {
+    "displayName": "authorInfo"
+  },
+  "options": {},
+  "attributes": {
+    "Image": {
+      "type": "media",
+      "multiple": false,
+      "required": true,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "name": {
+      "type": "string",
+      "default": "Isabella Russo",
+      "required": true
+    },
+    "description": {
+      "type": "text",
+      "default": "In the world of pots and pans, I'm on a mission to turn every meal into a masterpiece. Cooks Delight is not just a blog; it's a shared space where the love for food transcends boundaries. Here, we celebrate the art of crafting meals that not only nourish the body but also feed the soul.",
+      "required": true
+    }
+  },
+  "config": {}
+}

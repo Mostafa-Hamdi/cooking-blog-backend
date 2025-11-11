@@ -1,0 +1,24 @@
+{
+  "collectionName": "components_components_nutritional_values",
+  "info": {
+    "displayName": "nutritionalValue"
+  },
+  "options": {},
+  "attributes": {
+    "heading": {
+      "type": "string",
+      "required": true
+    },
+    "subHeading": {
+      "type": "string",
+      "required": true
+    },
+    "nutritionBullet": {
+      "type": "component",
+      "component": "components.nutrition-bullet",
+      "repeatable": true,
+      "required": true
+    }
+  },
+  "config": {}
+}

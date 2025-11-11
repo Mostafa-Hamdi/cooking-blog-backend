@@ -1,0 +1,33 @@
+{
+  "collectionName": "components_layout_headers",
+  "info": {
+    "displayName": "header"
+  },
+  "options": {},
+  "attributes": {
+    "logo": {
+      "type": "media",
+      "multiple": false,
+      "required": true,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "menuItems": {
+      "type": "component",
+      "component": "components.link",
+      "repeatable": true
+    },
+    "enableSearch": {
+      "type": "boolean",
+      "required": true,
+      "default": true
+    },
+    "btn": {
+      "type": "component",
+      "component": "components.link",
+      "repeatable": false
+    }
+  },
+  "config": {}
+}

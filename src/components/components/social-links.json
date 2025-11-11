@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_components_social_links",
+  "info": {
+    "displayName": "socialLinks"
+  },
+  "options": {},
+  "attributes": {
+    "facebookURL": {
+      "type": "string"
+    },
+    "instagramURL": {
+      "type": "string"
+    },
+    "youtubeURL": {
+      "type": "string"
+    },
+    "twitterURL": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

@@ -1,0 +1,51 @@
+{
+  "kind": "singleType",
+  "collectionName": "header_and_footers",
+  "info": {
+    "singularName": "header-and-footer",
+    "pluralName": "header-and-footers",
+    "displayName": "headerAndFooter"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {
+    "i18n": {
+      "localized": true
+    }
+  },
+  "attributes": {
+    "header": {
+      "type": "component",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "component": "layout.header",
+      "repeatable": false,
+      "required": true
+    },
+    "footer": {
+      "type": "component",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "component": "layout.footer",
+      "repeatable": false
+    },
+    "subscripeSection": {
+      "type": "component",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "component": "layout.subscripe-section",
+      "repeatable": false,
+      "required": true
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_layout_newest_recipes",
+  "info": {
+    "displayName": "newestRecipes"
+  },
+  "options": {},
+  "attributes": {
+    "heading": {
+      "type": "string",
+      "required": true
+    },
+    "blogs": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::blog.blog"
+    }
+  },
+  "config": {}
+}

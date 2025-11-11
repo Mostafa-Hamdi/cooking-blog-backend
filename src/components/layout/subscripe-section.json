@@ -1,0 +1,40 @@
+{
+  "collectionName": "components_layout_subscripe_sections",
+  "info": {
+    "displayName": "newsletterSection"
+  },
+  "options": {},
+  "attributes": {
+    "subHeading": {
+      "type": "string",
+      "required": true
+    },
+    "heading": {
+      "type": "string",
+      "required": true
+    },
+    "paragraph": {
+      "type": "text",
+      "required": true
+    },
+    "formText": {
+      "type": "string",
+      "default": "subscripe",
+      "required": true
+    },
+    "inputPlaceholder": {
+      "type": "string",
+      "default": "Email Address",
+      "required": true
+    },
+    "backgroundImage": {
+      "type": "media",
+      "multiple": false,
+      "required": true,
+      "allowedTypes": [
+        "images"
+      ]
+    }
+  },
+  "config": {}
+}

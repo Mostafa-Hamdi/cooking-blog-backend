@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_components_follows",
+  "info": {
+    "displayName": "follow"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "SocialLinks": {
+      "type": "component",
+      "component": "components.link",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

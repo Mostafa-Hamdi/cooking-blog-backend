@@ -1,0 +1,70 @@
+{
+  "kind": "singleType",
+  "collectionName": "hero_pages",
+  "info": {
+    "singularName": "hero-page",
+    "pluralName": "hero-pages",
+    "displayName": "homePage"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {
+    "i18n": {
+      "localized": true
+    }
+  },
+  "attributes": {
+    "heroSection": {
+      "type": "component",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "component": "layout.hero-section",
+      "repeatable": false,
+      "required": true
+    },
+    "exploreSection": {
+      "type": "component",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "component": "layout.explore-section",
+      "repeatable": false
+    },
+    "recipes": {
+      "type": "component",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "component": "layout.recipes",
+      "repeatable": false
+    },
+    "featuredRecipes": {
+      "type": "component",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "component": "layout.featured-recipes",
+      "repeatable": false
+    },
+    "aboutSection": {
+      "type": "component",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "component": "layout.about-section",
+      "repeatable": false
+    }
+  }
+}

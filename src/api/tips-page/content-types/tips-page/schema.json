@@ -1,0 +1,69 @@
+{
+  "kind": "singleType",
+  "collectionName": "tips_pages",
+  "info": {
+    "singularName": "tips-page",
+    "pluralName": "tips-pages",
+    "displayName": "tipsPage"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {
+    "i18n": {
+      "localized": true
+    }
+  },
+  "attributes": {
+    "heroSection": {
+      "type": "component",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "component": "components.hero-section-tips",
+      "repeatable": false
+    },
+    "newestRecipes": {
+      "type": "component",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "component": "layout.newest-recipes",
+      "repeatable": false
+    },
+    "nourishingSection": {
+      "type": "component",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "component": "layout.nourishing-section",
+      "repeatable": false
+    },
+    "tipsSection": {
+      "type": "component",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "component": "layout.tips-section",
+      "repeatable": false
+    },
+    "subscripeSection": {
+      "type": "component",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "component": "layout.subscripe-section",
+      "repeatable": false
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_layout_nourishing_sections",
+  "info": {
+    "displayName": "nourishingSection"
+  },
+  "options": {},
+  "attributes": {
+    "heading": {
+      "type": "string",
+      "required": true
+    },
+    "blogs": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::blog.blog"
+    }
+  },
+  "config": {}
+}

@@ -1,0 +1,24 @@
+{
+  "collectionName": "components_components_badges",
+  "info": {
+    "displayName": "badge"
+  },
+  "options": {},
+  "attributes": {
+    "label": {
+      "type": "string",
+      "required": true
+    },
+    "badgeType": {
+      "type": "enumeration",
+      "required": true,
+      "enum": [
+        "primary",
+        "secondary",
+        "accent",
+        "transparent"
+      ]
+    }
+  },
+  "config": {}
+}

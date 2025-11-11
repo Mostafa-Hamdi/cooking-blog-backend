@@ -1,0 +1,18 @@
+{
+  "collectionName": "components_components_nutrition_bullets",
+  "info": {
+    "displayName": "nutritionBullet"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "stats": {
+      "type": "string",
+      "required": true
+    }
+  },
+  "config": {}
+}

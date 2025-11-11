@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_components_equipment",
+  "info": {
+    "displayName": "equipment"
+  },
+  "options": {},
+  "attributes": {
+    "bullet": {
+      "type": "component",
+      "component": "components.bullet",
+      "repeatable": true,
+      "required": true
+    }
+  },
+  "config": {}
+}

@@ -1,0 +1,23 @@
+{
+  "collectionName": "components_components_hero_section_tips",
+  "info": {
+    "displayName": "heroSectionTips"
+  },
+  "options": {},
+  "attributes": {
+    "heading": {
+      "type": "string",
+      "required": true
+    },
+    "paragraph": {
+      "type": "text",
+      "required": true
+    },
+    "features": {
+      "type": "component",
+      "component": "components.feature",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}
